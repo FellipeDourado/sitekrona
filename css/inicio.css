@@ -1,0 +1,708 @@
+
+/* ==========================================================================
+   1. ESTRUTURA DAS SEÇÕES DA HOME
+   ========================================================================== */
+
+main > section {
+    width: 100%;
+    padding: clamp(60px, 9vw, 110px) var(--espaco-lateral);
+    
+}
+
+main > section h2 {
+    margin-bottom: 28px;
+
+    color: var(--azul-escuro);
+    font-size: clamp(28px, 3.6vw, 42px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+}
+
+main > section.sobre-nos {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8em;
+
+    width: 100%;
+    min-height: 100vh;
+
+    padding: clamp(65px, 8vw, 110px) var(--espaco-lateral);
+
+    background:
+        radial-gradient(
+            ellipse 55% 45% at 50% 12%,
+            rgba(220, 160, 180, 0.85) 0%,
+            rgba(150, 65, 85, 0.45) 45%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 45% 40% at 50% 35%,
+            rgba(190, 20, 35, 0.95) 0%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 40% 35% at 50% 72%,
+            rgba(190, 0, 0, 0.95) 0%,
+            transparent 100%
+        ),
+
+        linear-gradient(
+            110deg,
+            #20090d 0%,
+            #4a080d 50%,
+            #20090d 100%
+        );
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main > section.sobre-nos img {
+    max-width: 500px;
+    height: auto;
+
+    border-radius: 12px;
+    box-shadow: var(--sombra-forte);
+}
+
+/* TÍTULO */
+
+main > section.sobre-nos h2 {
+    width: 100%;
+    max-width: 900px;
+
+    color: #ffffff !important;
+}
+
+
+/* TEXTO DA SEÇÃO */
+
+main > section.sobre-nos p,
+main > section.sobre-nos [data-i18n="aboutPageText"] {
+    width: 100%;
+    max-width: 1050px;
+
+    margin: 0 0 18px;
+
+    color: #ffffff !important;
+
+    font-size: clamp(15px, 1.2vw, 17px);
+    line-height: 1.95;
+    text-align: justify;
+}
+
+
+/* GARANTE TEXTO BRANCO NOS ELEMENTOS INTERNOS */
+
+main > section.sobre-nos p *,
+main > section.sobre-nos [data-i18n="aboutPageText"] * {
+    color: #ffffff !important;
+}
+
+
+/* DESTAQUES */
+
+main > section.sobre-nos strong {
+    color: #ffffff !important;
+    font-weight: 800;
+}
+
+
+main > section h2::after {
+    content: "";
+    display: block;
+
+    width: 56px;
+    height: 4px;
+    margin-top: 16px;
+
+    background: var(--gradiente-vermelho);
+    border-radius: 4px;
+}
+
+main > section h2 strong {
+    color: var(--vermelho);
+    font-weight: 800;
+}
+
+main > section h3 {
+    margin-bottom: 30px;
+
+    color: var(--cinza-texto);
+    font-size: clamp(16px, 1.6vw, 19px);
+    font-weight: 500;
+    line-height: 1.55;
+}
+
+main > section p {
+    max-width: 75ch;
+    margin-bottom: 18px;
+    
+    color: var(--cinza-texto);
+    font-size: 16.5px;
+    line-height: 1.8;
+}
+
+main > section:nth-of-type(even) {
+    background: linear-gradient(180deg, var(--cinza-fundo) 0%, #E9EEF3 100%);
+}
+
+
+/* ==========================================================================
+   2. HERO DA HOME
+   IMPORTANTE: adicione class="home-hero" na primeira seção da Home.
+   ========================================================================== */
+
+.home-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: min(78vh, 720px);
+
+    color: var(--branco);
+    background:
+        radial-gradient(circle at 85% 15%, rgba(214, 40, 40, 0.38) 0%, transparent 45%),
+        radial-gradient(circle at 10% 90%, rgba(23, 105, 170, 0.45) 0%, transparent 50%),
+        var(--gradiente-azul);
+}
+
+.home-hero h2 {
+    max-width: 18ch;
+    color: var(--branco);
+    font-size: clamp(34px, 5.6vw, 64px);
+    letter-spacing: -0.03em;
+}
+
+.home-hero h2 strong {
+    color: var(--vermelho-claro);
+}
+
+.home-hero h3 {
+    max-width: 60ch;
+    color: #D5E4F0;
+}
+
+.home-hero p {
+    color: #C2D3E2;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .home-hero > * {
+        animation: entrada 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    }
+
+    .home-hero > *:nth-child(2) {
+        animation-delay: 0.12s;
+    }
+
+    .home-hero > *:nth-child(3) {
+        animation-delay: 0.24s;
+    }
+
+    .home-hero > *:nth-child(n+4) {
+        animation-delay: 0.36s;
+    }
+}
+
+@keyframes entrada {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==========================================================================
+   3. CARDS - IMAGENS ANIMADAS
+   ========================================================================== */
+
+#cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 330px));
+    justify-content: center;
+    gap: 20px;
+
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+#cards .card {
+    position: relative;
+
+    width: 100%;
+    aspect-ratio: 300 / 260;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    overflow: visible;
+    cursor: pointer;
+}
+
+#cards .card::before,
+#cards .card::after {
+    display: none;
+    content: none;
+}
+
+#cards .card-content {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    overflow: visible;
+}
+
+#cards .card-content img {
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+    object-fit: contain;
+    background: transparent;
+
+    transition:
+        transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1),
+        filter 0.5s ease;
+
+    will-change: transform;
+}
+
+/* ANIMAÇÃO ORIGINAL PRESERVADA */
+
+@media (hover: hover) {
+    #cards .card:hover .card-content img {
+        transform: scale(1.1) translateY(-8px);
+        filter: drop-shadow(0 22px 22px rgba(16, 38, 61, 0.22));
+    }
+}
+
+#cards .card:focus-within .card-content img {
+    transform: scale(1.05);
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    #cards {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 300px));
+        gap: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    #cards {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 340px;
+        gap: 20px;
+    }
+}
+
+
+/* ==========================================================================
+   4. CARROSSEL DE LOGOTIPOS
+   ========================================================================== */
+
+#logo-carousel {
+    --duracao: 30s;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    padding: 20px 0;
+
+    overflow: hidden;
+}
+
+#logo-carousel .logo-row {
+    width: 100%;
+    overflow: hidden;
+
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+#logo-carousel .logo-track {
+    display: flex;
+    width: max-content;
+
+    animation: scroll var(--duracao) linear infinite;
+    will-change: transform;
+}
+
+#logo-carousel .logo-row:hover .logo-track,
+#logo-carousel .logo-row:focus-within .logo-track {
+    animation-play-state: paused;
+}
+
+#logo-carousel .logo-group {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 18px;
+
+    padding-right: 18px;
+}
+
+#logo-carousel .logo-card {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 160px;
+    height: 90px;
+    padding: 16px;
+
+    background: var(--branco);
+    border: 1px solid var(--cinza-borda);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+
+    transition: transform var(--transicao), border-color var(--transicao), box-shadow var(--transicao);
+}
+
+#logo-carousel .logo-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--vermelho);
+    box-shadow: var(--sombra-forte);
+}
+
+#logo-carousel .logo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    filter: grayscale(1);
+    opacity: 0.7;
+    transition: filter var(--transicao), opacity var(--transicao);
+}
+
+#logo-carousel .logo-card:hover img {
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+#logo-carousel .reverse .logo-track {
+    animation-direction: reverse;
+    animation-duration: 35s;
+}
+
+#logo-carousel .logo-row:last-child .logo-track {
+    animation-duration: 40s;
+}
+
+@keyframes scroll {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    to {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+
+
+/* ==========================================================================
+   5. FORMULÁRIO DE CONTATO
+   ========================================================================== */
+
+.contact-form {
+    width: 100%;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: clamp(24px, 4.5vw, 48px);
+
+    background: var(--branco);
+    border: 1px solid var(--cinza-borda);
+    border-top: 5px solid var(--vermelho);
+    border-radius: 20px;
+    box-shadow: var(--sombra-forte);
+}
+
+.contact-form .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -10px;
+}
+
+.contact-form .col-lg-6 {
+    width: 50%;
+    padding: 0 10px;
+}
+
+.contact-form .col-12 {
+    width: 100%;
+    padding: 0 10px;
+}
+
+.contact-form .mb-4 {
+    margin-bottom: 22px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 7px;
+
+    color: var(--azul-escuro);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px 18px;
+
+    color: var(--azul-escuro);
+    font-size: 16px;
+
+    background: var(--cinza-fundo);
+    border: 1.5px solid transparent;
+    border-radius: 12px;
+
+    outline: none;
+    transition: background var(--transicao), border-color var(--transicao), box-shadow var(--transicao);
+}
+
+.contact-form input {
+    height: 54px;
+}
+
+.contact-form textarea {
+    min-height: 170px;
+    resize: vertical;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #6F7D8A;
+    opacity: 1;
+}
+
+.contact-form input:hover,
+.contact-form textarea:hover {
+    border-color: var(--cinza-borda);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    background: var(--branco);
+    border-color: var(--vermelho);
+    box-shadow: 0 0 0 4px rgba(214, 40, 40, 0.14);
+}
+
+.contact-form input:user-invalid,
+.contact-form textarea:user-invalid {
+    border-color: var(--vermelho-escuro);
+    background: #FFF5F5;
+}
+
+.contact-form button {
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 22px;
+
+    color: var(--branco);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+
+    background: var(--gradiente-vermelho);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(183, 28, 28, 0.25);
+
+    transition: transform var(--transicao), box-shadow var(--transicao), filter var(--transicao);
+}
+
+.contact-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(183, 28, 28, 0.35);
+    filter: brightness(1.05);
+}
+
+.contact-form button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(183, 28, 28, 0.3);
+}
+
+.contact-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* ==========================================================================
+   6. IGUALDADE SALARIAL
+   ========================================================================== */
+
+main > section[aria-labelledby="igualdade-salarial"] {
+    background: var(--branco);
+}
+
+main > section[aria-labelledby="igualdade-salarial"] p {
+    max-width: 950px;
+}
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 15px 32px;
+
+    color: var(--branco);
+    font-weight: 700;
+    text-align: center;
+
+    background: var(--gradiente-vermelho);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(183, 28, 28, 0.25);
+
+    transition: transform var(--transicao), box-shadow var(--transicao), filter var(--transicao);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    color: var(--branco);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(183, 28, 28, 0.35);
+    filter: brightness(1.05);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(183, 28, 28, 0.3);
+}
+
+
+/* ==========================================================================
+   RELATÓRIO PDF — TEXTO À ESQUERDA E DOCUMENTO À DIREITA
+   ========================================================================== */
+
+main > section.relatorio-pdf {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+
+    width: 100%;
+    max-width: 1500px;
+    min-height: 85vh;
+    margin: 0 auto;
+}
+
+/* TEXTO E BOTÃO */
+
+.relatorio-texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    width: 100%;
+}
+
+.relatorio-texto h2 {
+    color: var(--azul-escuro);
+}
+
+.relatorio-texto p {
+    max-width: 500px;
+    margin-bottom: 25px;
+
+    color: var(--cinza-texto);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* BOTÃO */
+
+.relatorio-texto .btn-primary {
+    margin-top: 10px;
+}
+
+/* VISUALIZADOR PDF */
+
+.visualizador-pdf {
+    width: 100%;
+    height: 85vh;
+    min-height: 450px;
+
+    border: 1px solid var(--cinza-borda);
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: var(--sombra);
+    background: var(--branco);
+}
+
+.visualizador-pdf iframe {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+}
+
+
+/* ==========================================================================
+   8. MAPA
+   ========================================================================== */
+
+.google-map {
+    width: 100%;
+    padding: 0;
+
+    overflow: hidden;
+    background: var(--cinza-fundo);
+    border-top: 1px solid var(--cinza-borda);
+}
+
+.google-map iframe {
+    display: block;
+
+    width: 100%;
+    height: 420px;
+
+    border: 0;
+}

@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/contato.css">
+
+    <title>Contato - Grupo Krona</title>
+</head>
+
+<body>
+
+    <!-- =====================================================
+         CABEÇALHO
+    ====================================================== -->
+
+    <header>
+
+        <img
+            src="/assets/Logotipo Branco.png"
+            alt="Logo do Grupo Krona"
+            width="150"
+        >
+
+        <h1 data-i18n="welcome">
+            Bem-vindo ao Grupo Krona
+        </h1>
+
+        <nav>
+            <ul>
+
+                <li>
+                    <a href="inicio.html" data-i18n="home">
+                        Início
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sobre.html" data-i18n="about">
+                        Sobre
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./ERRO/404.html" data-i18n="services">
+                        Serviços
+                    </a>
+                </li>
+
+                <!-- PRODUTOS -->
+
+                <li class="dropdown">
+
+                    <button class="dropdown-toggle" type="button" data-i18n="products">
+                        Produtos
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <a href="" target="_blank" data-i18n="timeManagement">
+                            Controle de Jornada
+                        </a>
+
+                        <a href="./torre.html" target="_blank" data-i18n="controlTower">
+                            Torre de Controle
+                        </a>
+
+                        <a href="" target="_blank" data-i18n="kronaTwo">
+                            Krona Two
+                        </a>
+
+                        <a href="" target="_blank" data-i18n="checklistOea">
+                            Checklist OEA
+                        </a>
+
+                    </div>
+
+                </li>
+
+                <li>
+                    <a href="torre.html" data-i18n="controlTower">
+                        Torre de Controle
+                    </a>
+                </li>
+
+                <!-- CONTATO -->
+
+                <li class="dropdown">
+
+                    <button class="dropdown-toggle" type="button" data-i18n="contact">
+                        Contato
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <a href="contato.html" data-i18n="contact">
+                            Contato
+                        </a>
+
+                        <a href="trabalhe.html" data-i18n="careers">
+                            Trabalhe Conosco
+                        </a>
+
+                    </div>
+
+                </li>
+
+            </ul>
+        </nav>
+
+        <!-- ACESSO RÁPIDO -->
+
+        <ul class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+
+                <span data-i18n="quickAccess">
+                    Acesso Rápido
+                </span>
+
+                <span class="dropdown-arrow">&#9662;</span>
+
+            </button>
+
+            <div class="dropdown-menu">
+
+                <a
+                    href="https://krona.api.br:8443/sistema/login.aspx"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="KronaTwo"
+                >
+                    Krona Two
+                </a>
+
+                <a href="https://c2tower.grupokrona.com.br/login"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-i18n="controlTower">
+                    Torre de Controle
+                </a>
+
+                <a href="https://www.kronalabs.com.br/Account/Login?ReturnUrl=%2f"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-i18n="timeManagement">
+                    Controle de Jornada
+                </a>
+
+                <a href="https://grupokrona.eadplataforma.app/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-i18n="elearning">
+                    E-learning
+                </a>
+
+                <a href="http://192.168.1.58/intranet/index.html"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-i18n="intranet">
+                    Intranet
+                </a>
+
+            </div>
+
+        </ul>
+
+<!-- SELETOR DE IDIOMA -->
+       <div class="language-dropdown">
+    <button class="language-selected" id="languageButton" type="button">
+        <img src="https://flagcdn.com/w40/br.png" alt="Português">
+        <span>PT</span>
+        <i class="bi bi-chevron-down"></i>
+    </button>
+
+    <div class="language-options" id="languageOptions">
+        <button type="button" data-lang="pt">
+            <img src="https://flagcdn.com/w40/br.png" alt="">
+            Português
+        </button>
+
+        <button type="button" data-lang="en">
+            <img src="https://flagcdn.com/w40/us.png" alt="">
+            English
+        </button>
+
+        <button type="button" data-lang="es">
+            <img src="https://flagcdn.com/w40/es.png" alt="">
+            Español
+        </button>
+    </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         CONTEÚDO PRINCIPAL
+    ====================================================== -->
+
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+
+        <section class="contato">
+
+            <h2 data-i18n="contact">
+                Contato
+            </h2>
+
+            <div>
+
+                <p data-i18n="contactPageText">
+                    Entre em contato conosco para obter mais informações sobre nossos produtos e serviços.
+                </p>
+
+                <p data-i18n="contactPageInfo">
+                    Preencha o formulário abaixo ou utilize os canais de comunicação disponíveis.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             INFORMAÇÕES DE CONTATO
+        ====================================================== -->
+
+        <section class="contact-info">
+
+            <div class="contact-info-grid">
+
+                <!-- TELEFONES -->
+
+                <article class="contact-card">
+
+                    <img
+                        src="/assets/telefone.png"
+                        alt="Ícone de telefone"
+                        class="img-fluid"
+                    >
+
+                    <h3 data-i18n="phoneNumber">
+                        Telefone
+                    </h3>
+
+                    <p>
+                        <a href="tel:551136140400">
+                            (11) 3614-0400
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="tel:5511915881764">
+                            (11) 91588-1764
+                        </a>
+                    </p>
+
+                </article>
+
+
+                <!-- E-MAILS -->
+
+                <article class="contact-card">
+
+                    <img
+                        src="/assets/email.png"
+                        alt="Ícone de e-mail"
+                        class="img-fluid"
+                    >
+
+                    <h3 data-i18n="email">
+                        E-mail
+                    </h3>
+
+                    <p>
+                        <a href="mailto:contato@kronatech.com.br">
+                            contato@kronatech.com.br
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="mailto:sac@kronatech.com.br">
+                            sac@kronatech.com.br
+                        </a>
+                    </p>
+
+                </article>
+
+
+                <!-- ENDEREÇO -->
+
+                <article class="contact-card">
+
+                    <img
+                        src="/assets/endereco.png"
+                        alt="Ícone de localização"
+                        class="img-fluid"
+                    >
+
+                    <h3 data-i18n="address">
+                        Endereço
+                    </h3>
+
+                    <p data-i18n="streetAddress">
+                        Rua Guaíra, 83
+                    </p>
+
+                    <p data-i18n="cityAddress">
+                        Guarulhos - SP
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             FORMULÁRIO DE CONTATO
+        ====================================================== -->
+
+        <br>
+
+        <section class="contact-form-section">
+
+            <h2
+                class="mb-5 text-center"
+                data-i18n="contactByEmail"
+            >
+                Entre em contato pelo e-mail
+            </h2>
+
+            <br>
+
+            <form
+                action="mail/sendmail.php"
+                method="POST"
+                class="contact-form"
+                role="form"
+            >
+
+                <div class="row">
+
+                    <!-- NOME -->
+
+                    <div class="col-lg-6 mb-4">
+
+                        <input
+                            type="text"
+                            name="nome"
+                            id="nome"
+                            class="form-control"
+                            placeholder="Digite seu nome"
+                            data-i18n-placeholder="namePlaceholder"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- E-MAIL -->
+
+                    <div class="col-lg-6 mb-4">
+
+                        <input
+                            type="email"
+                            name="email"
+                            id="email"
+                            class="form-control"
+                            placeholder="Digite seu e-mail"
+                            data-i18n-placeholder="emailPlaceholder"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- TELEFONE -->
+
+                    <div class="col-lg-6 mb-4">
+
+                        <input
+                            type="tel"
+                            name="tel"
+                            id="tel"
+                            class="form-control"
+                            placeholder="Digite seu telefone"
+                            data-i18n-placeholder="phonePlaceholder"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- ASSUNTO -->
+
+                    <div class="col-lg-6 mb-4">
+
+                        <input
+                            type="text"
+                            name="assunto"
+                            id="assunto"
+                            class="form-control"
+                            placeholder="Qual o assunto?"
+                            data-i18n-placeholder="subjectPlaceholder"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- MENSAGEM -->
+
+                    <div class="col-12 mb-4">
+
+                        <textarea
+                            name="mensagem"
+                            id="mensagem"
+                            rows="8"
+                            class="form-control"
+                            placeholder="Digite sua mensagem"
+                            data-i18n-placeholder="messagePlaceholder"
+                            required
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <!-- IDENTIFICAÇÃO DO FORMULÁRIO -->
+
+                <input
+                    type="hidden"
+                    name="form_type"
+                    value="subject_form"
+                >
+
+
+                <!-- BOTÃO ENVIAR -->
+
+                <div class="col-lg-5 col-12 mx-auto mt-2">
+
+                    <button type="submit" class="form-control">
+
+                        <span data-i18n="sendForm">
+                            Enviar Formulário
+                        </span>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <br>
+
+    </main>
+
+
+    <!-- =====================================================
+         RODAPÉ
+    ====================================================== -->
+
+    <footer>
+
+        <div class="col-12">
+
+            <h5 class="text-white">
+
+                <i class="bi-geo-alt-fill me-2"></i>
+
+                <a
+                    href="https://www.google.com/maps/place/Grupo+Krona+-+Gerenciamento+de+Riscos/@-23.4640635,-46.5255887,15z/data=!4m6!3m5!1s0x94ce5f12fd9e02d3:0x7a36c96c493cc91!8m2!3d-23.4640635!4d-46.5255887!16s%2Fg%2F1ptymscrj?entry=ttu"
+                    class="custom-link address"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Rua Guaíra, 83 - Jardim Barbosa
+                </a>
+
+            </h5>
+
+
+            <a
+                href="mailto:contato@kronatech.com.br"
+                class="custom-link mt-3"
+            >
+                contato@kronatech.com.br
+            </a>
+
+            <br>
+
+
+            <a
+                href="mailto:sac@kronatech.com.br"
+                class="custom-link mt-3"
+            >
+                sac@kronatech.com.br
+            </a>
+
+            <br>
+
+
+            <a
+                href="tel:551136140400"
+                class="custom-link mt-3 mb-5"
+            >
+                (11) 3614-0400
+            </a>
+
+        </div>
+
+
+        <!-- REDES SOCIAIS -->
+
+        <div class="col-lg-3 col-5 ms-auto">
+
+            <ul class="social-icon">
+
+                <li>
+
+                    <a
+                        href="https://www.facebook.com/profile.php?id=61576161253268"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-icon-link bi-facebook"
+                    >
+                        <img
+                            src="/assets/facebook.png"
+                            alt="Facebook"
+                            width="20"
+                            height="20"
+                        >
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a
+                        href="https://www.instagram.com/grupokrona_oficial/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-icon-link bi-instagram"
+                    >
+                        <img
+                            src="/assets/instagram.png"
+                            alt="Instagram"
+                            width="20"
+                            height="20"
+                        >
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a
+                        href="https://www.linkedin.com/company/grupokrona-gerenciamento-de-risco/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-icon-link bi-linkedin"
+                    >
+                        <img
+                            src="/assets/linkedin.png"
+                            alt="LinkedIn"
+                            width="20"
+                            height="20"
+                        >
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <p data-i18n="copyright">
+            © 2026 Grupo Krona. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="./js/traducao.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+</html>

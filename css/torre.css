@@ -1,0 +1,1101 @@
+
+/* ==========================================================================
+   TORRE DE CONTROLE — GRUPO KRONA
+   Identidade visual institucional
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. VARIÁVEIS E CONFIGURAÇÕES
+   ========================================================================== */
+
+:root {
+    --torre-azul: #10263D;
+    --torre-azul-medio: #1B4468;
+    --torre-azul-claro: #1769AA;
+    --torre-vermelho: #D62828;
+    --torre-vermelho-escuro: #B71C1C;
+
+    --torre-branco: #FFFFFF;
+    --torre-cinza: #F2F5F8;
+    --torre-texto: #4F5D6A;
+    --torre-borda: #DCE3EA;
+
+    --torre-sombra:
+        0 12px 35px rgba(16, 38, 61, 0.09);
+
+    --torre-sombra-forte:
+        0 22px 55px rgba(16, 38, 61, 0.16);
+
+    --torre-gradiente:
+        linear-gradient(135deg, #E23636 0%, #B71C1C 100%);
+
+    --torre-transicao:
+        0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+
+/* ==========================================================================
+   2. CONFIGURAÇÕES GERAIS
+   ========================================================================== */
+
+main {
+    width: 100%;
+    overflow: hidden;
+}
+
+main section {
+    position: relative;
+    width: 100%;
+}
+
+main .section-eyebrow,
+main .torre-eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+
+    color: var(--torre-vermelho);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+main .section-heading {
+    max-width: 780px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+main .section-heading h2 {
+    margin-bottom: 18px;
+
+    color: var(--torre-azul);
+    font-size: clamp(29px, 4vw, 44px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+}
+
+main .section-heading h2::after {
+    content: "";
+    display: block;
+
+    width: 58px;
+    height: 4px;
+    margin: 20px auto 0;
+
+    background: var(--torre-gradiente);
+    border-radius: 5px;
+}
+
+main .section-heading p {
+    max-width: 680px;
+    margin: 0 auto;
+
+    color: var(--torre-texto);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================================================
+   3. HERO
+   ========================================================================== */
+
+.torre-hero {
+    position: relative;
+    isolation: isolate;
+
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    align-items: center;
+    gap: 55px;
+
+    min-height: 720px;
+    padding: 90px var(--espaco-lateral) 110px;
+
+    color: var(--torre-branco);
+
+     background:
+        radial-gradient(
+            ellipse 55% 45% at 50% 12%,
+            rgba(220, 160, 180, 0.85) 0%,
+            rgba(150, 65, 85, 0.45) 45%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 45% 40% at 50% 35%,
+            rgba(190, 20, 35, 0.95) 0%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 40% 35% at 50% 72%,
+            rgba(190, 0, 0, 0.95) 0%,
+            transparent 100%
+        ),
+
+        linear-gradient(
+            110deg,
+            #20090d 0%,
+            #4a080d 50%,
+            #20090d 100%
+        );
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.torre-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 520px;
+    height: 520px;
+
+    top: -250px;
+    right: -100px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 50px rgba(255, 255, 255, 0.025),
+        0 0 0 100px rgba(255, 255, 255, 0.018);
+}
+
+.torre-hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 650px;
+}
+
+.torre-hero .torre-eyebrow {
+    color: #FF7777;
+}
+
+.torre-hero h1 {
+    max-width: 650px;
+    margin-bottom: 25px;
+
+    color: var(--torre-branco);
+    font-size: clamp(42px, 5.5vw, 68px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+
+.torre-hero-content > p {
+    max-width: 570px;
+    margin-bottom: 35px;
+
+    color: #D5E4F0;
+    font-size: clamp(16px, 1.4vw, 18px);
+    line-height: 1.9;
+}
+
+.torre-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+.torre-hero .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 54px;
+    margin: 0;
+    padding: 15px 28px;
+
+    color: var(--torre-branco);
+    font-weight: 700;
+
+    background: var(--torre-gradiente);
+    border-radius: 10px;
+
+    box-shadow: 0 10px 25px rgba(214, 40, 40, 0.25);
+
+    transition:
+        transform var(--torre-transicao),
+        box-shadow var(--torre-transicao),
+        filter var(--torre-transicao);
+}
+
+.torre-hero .btn-primary:hover {
+    color: var(--torre-branco);
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(214, 40, 40, 0.35);
+    filter: brightness(1.08);
+}
+
+.torre-hero .btn-outline-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 54px;
+    padding: 14px 27px;
+
+    color: var(--torre-branco);
+    font-size: 14px;
+    font-weight: 700;
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 10px;
+
+    transition:
+        background var(--torre-transicao),
+        border-color var(--torre-transicao),
+        transform var(--torre-transicao);
+}
+
+.torre-hero .btn-outline-light:hover {
+    color: var(--torre-branco);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: var(--torre-branco);
+    transform: translateY(-3px);
+}
+
+.torre-hero-image {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+}
+
+.torre-hero-image img {
+    width: 100%;
+    max-width: 680px;
+    height: auto;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.25));
+
+    animation: torre-flutuar 5s ease-in-out infinite;
+}
+
+.torre-scroll {
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    color: #D5E4F0;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    transform: translateX(-50%);
+    transition: color var(--torre-transicao);
+}
+
+.torre-scroll:hover {
+    color: var(--torre-branco);
+}
+
+.torre-scroll i {
+    font-size: 14px;
+    animation: torre-seta 1.5s ease-in-out infinite;
+}
+
+
+/* ==========================================================================
+   4. APRESENTAÇÃO DA SOLUÇÃO
+   ========================================================================== */
+
+.torre-intro {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 70px;
+
+    padding: 110px var(--espaco-lateral);
+
+    background: var(--torre-branco);
+}
+
+.torre-intro-content h2 {
+    max-width: 650px;
+    margin-bottom: 25px;
+
+    color: var(--torre-azul);
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 800;
+    line-height: 1.17;
+    letter-spacing: -0.035em;
+}
+
+.torre-intro-content h2::after {
+    content: "";
+    display: block;
+
+    width: 58px;
+    height: 4px;
+    margin-top: 20px;
+
+    background: var(--torre-gradiente);
+    border-radius: 5px;
+}
+
+.torre-intro-content p {
+    max-width: 620px;
+    color: var(--torre-texto);
+    font-size: 16px;
+    line-height: 1.95;
+}
+
+.torre-intro-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+}
+
+.torre-intro-image img {
+    width: 100%;
+    max-width: 680px;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 16px;
+    filter: drop-shadow(0 20px 25px rgba(16, 38, 61, 0.13));
+
+    transition: transform 0.6s ease;
+}
+
+.torre-intro-image img:hover {
+    transform: scale(1.035);
+}
+
+
+/* ==========================================================================
+   5. CARDS DE FUNCIONALIDADES
+   ========================================================================== */
+
+.torre-funcionalidades {
+    padding: 110px var(--espaco-lateral);
+
+    background:
+        linear-gradient(180deg, #F2F5F8 0%, #EAF0F5 100%);
+}
+
+.torre-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.torre-feature-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 250px;
+    padding: 32px;
+
+    background: var(--torre-branco);
+    border: 1px solid var(--torre-borda);
+    border-radius: 17px;
+
+    box-shadow: var(--torre-sombra);
+
+    transition:
+        transform var(--torre-transicao),
+        box-shadow var(--torre-transicao),
+        border-color var(--torre-transicao);
+}
+
+.torre-feature-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    top: 0;
+    left: 0;
+
+    width: 4px;
+    height: 0;
+
+    background: var(--torre-gradiente);
+    border-radius: 0 0 5px 0;
+
+    transition: height var(--torre-transicao);
+}
+
+.torre-feature-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(214, 40, 40, 0.3);
+    box-shadow: var(--torre-sombra-forte);
+}
+
+.torre-feature-card:hover::before {
+    height: 100%;
+}
+
+.feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+    margin-bottom: 24px;
+
+    color: var(--torre-vermelho);
+    font-size: 23px;
+
+    background: rgba(214, 40, 40, 0.08);
+    border-radius: 14px;
+
+    transition:
+        color var(--torre-transicao),
+        background var(--torre-transicao),
+        transform var(--torre-transicao);
+}
+
+.torre-feature-card:hover .feature-icon {
+    color: var(--torre-branco);
+    background: var(--torre-vermelho);
+    transform: rotate(-5deg) scale(1.08);
+}
+
+.torre-feature-card h3 {
+    margin-bottom: 12px;
+
+    color: var(--torre-azul);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.torre-feature-card p {
+    margin: 0;
+
+    color: var(--torre-texto);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+
+/* ==========================================================================
+   6. CONE DE RISCO
+   ========================================================================== */
+
+.torre-risk {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 65px;
+
+    padding: 115px var(--espaco-lateral);
+
+      background:
+        radial-gradient(
+            ellipse 55% 45% at 50% 12%,
+            rgba(220, 160, 180, 0.85) 0%,
+            rgba(150, 65, 85, 0.45) 45%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 45% 40% at 50% 35%,
+            rgba(190, 20, 35, 0.95) 0%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 40% 35% at 50% 72%,
+            rgba(190, 0, 0, 0.95) 0%,
+            transparent 100%
+        ),
+
+        linear-gradient(
+            110deg,
+            #20090d 0%,
+            #4a080d 50%,
+            #20090d 100%
+        );
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--torre-branco);
+}
+
+.torre-risk-content > .section-eyebrow {
+    color: #FF7777;
+}
+
+.torre-risk-content > h2 {
+    margin-bottom: 22px;
+
+    color: var(--torre-branco);
+    font-size: clamp(34px, 4.5vw, 48px);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.torre-risk-content > h2::after {
+    content: "";
+    display: block;
+
+    width: 58px;
+    height: 4px;
+    margin-top: 18px;
+
+    background: var(--torre-vermelho);
+    border-radius: 5px;
+}
+
+.torre-risk-content > p {
+    margin-bottom: 35px;
+
+    color: #D5E4F0;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.torre-risk-levels {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.risk-level {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    padding: 15px 17px;
+
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 12px;
+
+    transition:
+        background var(--torre-transicao),
+        transform var(--torre-transicao);
+}
+
+.risk-level:hover {
+    background: rgba(255, 255, 255, 0.11);
+    transform: translateX(6px);
+}
+
+.risk-dot {
+    flex-shrink: 0;
+
+    width: 12px;
+    height: 12px;
+    margin-top: 6px;
+
+    border-radius: 50%;
+    box-shadow: 0 0 12px currentColor;
+}
+
+.risk-dot.automatico {
+    color: #2ECC71;
+    background: #2ECC71;
+}
+
+.risk-dot.assistido {
+    color: #F1C40F;
+    background: #F1C40F;
+}
+
+.risk-dot.perda-sinal {
+    color: #3498DB;
+    background: #3498DB;
+}
+
+.risk-dot.suspeita {
+    color: #E67E22;
+    background: #E67E22;
+}
+
+.risk-dot.acidente {
+    color: #E74C3C;
+    background: #E74C3C;
+}
+
+.risk-dot.roubo {
+    color: #9B59B6;
+    background: #9B59B6;
+}
+
+.risk-level h3 {
+    margin-bottom: 5px;
+
+    color: var(--torre-branco);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.risk-level p {
+    margin: 0;
+
+    color: #C6D5E2;
+    font-size: 12.5px;
+    line-height: 1.7;
+}
+
+.torre-risk-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+}
+
+.torre-risk-image img {
+    width: 100%;
+    max-width: 570px;
+    height: auto;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.25));
+
+    transition: transform 0.6s ease;
+}
+
+.torre-risk-image img:hover {
+    transform: scale(1.04);
+}
+
+
+/* ==========================================================================
+   7. SEÇÕES DE FUNCIONALIDADES
+   ========================================================================== */
+
+.torre-solution {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 75px;
+
+    padding: 105px var(--espaco-lateral);
+
+    background: var(--torre-branco);
+}
+
+.torre-solution:nth-of-type(even) {
+    background: var(--torre-cinza);
+}
+
+.torre-solution-reverse .torre-solution-image {
+    order: 2;
+}
+
+.torre-solution-reverse .torre-solution-content {
+    order: 1;
+}
+
+.torre-solution-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+    padding: 12px;
+}
+
+.torre-solution-image img {
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+
+    object-fit: contain;
+
+    background: var(--torre-branco);
+    border: 1px solid var(--torre-borda);
+    border-radius: 16px;
+
+    box-shadow: var(--torre-sombra-forte);
+
+    transition:
+        transform 0.6s ease,
+        box-shadow 0.6s ease;
+}
+
+.torre-solution-image img:hover {
+    transform: translateY(-7px) scale(1.015);
+    box-shadow: 0 25px 55px rgba(16, 38, 61, 0.2);
+}
+
+.torre-solution-content {
+    max-width: 570px;
+}
+
+.torre-solution-content h2 {
+    margin-bottom: 22px;
+
+    color: var(--torre-azul);
+    font-size: clamp(30px, 3.7vw, 43px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+}
+
+.torre-solution-content h2::after {
+    content: "";
+    display: block;
+
+    width: 55px;
+    height: 4px;
+    margin-top: 18px;
+
+    background: var(--torre-gradiente);
+    border-radius: 5px;
+}
+
+.torre-solution-content p {
+    margin-bottom: 17px;
+
+    color: var(--torre-texto);
+    font-size: 15px;
+    line-height: 1.95;
+}
+
+
+/* ==========================================================================
+   8. PAINÉIS DE PERFORMANCE E EVENTOS
+   ========================================================================== */
+
+.torre-panels {
+    padding: 110px var(--espaco-lateral);
+
+    background:
+        linear-gradient(180deg, #F2F5F8 0%, #E9EEF3 100%);
+}
+
+.torre-panel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.torre-panel-card {
+    overflow: hidden;
+
+    background: var(--torre-branco);
+    border: 1px solid var(--torre-borda);
+    border-radius: 18px;
+
+    box-shadow: var(--torre-sombra);
+
+    transition:
+        transform var(--torre-transicao),
+        box-shadow var(--torre-transicao);
+}
+
+.torre-panel-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--torre-sombra-forte);
+}
+
+.torre-panel-card > img {
+    display: block;
+
+    width: 100%;
+    height: 280px;
+
+    object-fit: contain;
+    padding: 18px;
+
+    background: #E9EEF3;
+
+    transition: transform 0.6s ease;
+}
+
+.torre-panel-card:hover > img {
+    transform: scale(1.035);
+}
+
+.torre-panel-content {
+    padding: 28px 30px 32px;
+}
+
+.torre-panel-content h3 {
+    margin-bottom: 12px;
+
+    color: var(--torre-azul);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.torre-panel-content p {
+    margin: 0;
+
+    color: var(--torre-texto);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================================================
+   9. LISTA SIPAT
+   ========================================================================== */
+
+.torre-sipat-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+.torre-sipat-list li {
+    position: relative;
+
+    padding: 12px 13px 12px 36px;
+
+    color: var(--torre-azul);
+    font-size: 13px;
+    font-weight: 700;
+
+    background: var(--torre-cinza);
+    border: 1px solid var(--torre-borda);
+    border-radius: 9px;
+}
+
+.torre-sipat-list li::before {
+    content: "\f00c";
+    position: absolute;
+    left: 13px;
+    top: 50%;
+
+    color: var(--torre-vermelho);
+    font-family: "Font Awesome 6 Free";
+    font-size: 12px;
+    font-weight: 900;
+
+    transform: translateY(-50%);
+}
+
+
+/* ==========================================================================
+   10. CONTATO
+   ========================================================================== */
+
+.torre-contact {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 75px;
+
+    padding: 110px var(--espaco-lateral);
+
+     background:
+        radial-gradient(
+            ellipse 55% 45% at 50% 12%,
+            rgba(220, 160, 180, 0.85) 0%,
+            rgba(150, 65, 85, 0.45) 45%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 45% 40% at 50% 35%,
+            rgba(190, 20, 35, 0.95) 0%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 40% 35% at 50% 72%,
+            rgba(190, 0, 0, 0.95) 0%,
+            transparent 100%
+        ),
+
+        linear-gradient(
+            110deg,
+            #20090d 0%,
+            #4a080d 50%,
+            #20090d 100%
+        );
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.torre-contact-content .section-eyebrow {
+    color: #FF7777;
+}
+
+.torre-contact-content h2 {
+    margin-bottom: 22px;
+
+    color: var(--torre-branco);
+    font-size: clamp(34px, 4.5vw, 48px);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.torre-contact-content h2::after {
+    content: "";
+    display: block;
+
+    width: 58px;
+    height: 4px;
+    margin-top: 18px;
+
+    background: var(--torre-vermelho);
+    border-radius: 5px;
+}
+
+.torre-contact-content p {
+    max-width: 500px;
+
+    color: #D5E4F0;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.torre-contact .torre-contact-form {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+
+    padding: clamp(24px, 4vw, 42px);
+
+    background: var(--torre-branco);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-top: 5px solid var(--torre-vermelho);
+    border-radius: 18px;
+
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.2);
+}
+
+.torre-contact-form .form-group {
+    margin-bottom: 18px;
+}
+
+.torre-contact-form label {
+    display: block;
+    margin-bottom: 7px;
+
+    color: var(--torre-azul);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.torre-contact-form input,
+.torre-contact-form textarea {
+    display: block;
+
+    width: 100%;
+    padding: 13px 15px;
+
+    color: var(--torre-azul);
+    font-size: 14px;
+
+    background: var(--torre-cinza);
+    border: 1px solid transparent;
+    border-radius: 9px;
+    outline: none;
+
+    transition:
+        background var(--torre-transicao),
+        border-color var(--torre-transicao),
+        box-shadow var(--torre-transicao);
+}
+
+.torre-contact-form input {
+    min-height: 48px;
+}
+
+.torre-contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.torre-contact-form input:focus,
+.torre-contact-form textarea:focus {
+    background: var(--torre-branco);
+    border-color: var(--torre-vermelho);
+    box-shadow: 0 0 0 4px rgba(214, 40, 40, 0.12);
+}
+
+.torre-contact-form button {
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 22px;
+
+    color: var(--torre-branco);
+    font-size: 14px;
+    font-weight: 800;
+
+    background: var(--torre-gradiente);
+    border: none;
+    border-radius: 10px;
+
+    box-shadow: 0 8px 20px rgba(183, 28, 28, 0.25);
+
+    transition:
+        transform var(--torre-transicao),
+        box-shadow var(--torre-transicao),
+        filter var(--torre-transicao);
+}
+
+.torre-contact-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 13px 25px rgba(183, 28, 28, 0.35);
+    filter: brightness(1.06);
+}
+
+.torre-contact-form button:active {
+    transform: translateY(0);
+}
+
+
+/* ==========================================================================
+   11. ANIMAÇÕES
+   ========================================================================== */
+
+@keyframes torre-flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes torre-seta {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(7px);
+    }
+}

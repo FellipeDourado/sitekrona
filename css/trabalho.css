@@ -1,0 +1,382 @@
+
+/* =========================================================
+   PÁGINA TRABALHE CONOSCO
+   ========================================================= */
+
+
+/* =========================================================
+   1. SEÇÃO INICIAL
+   ========================================================= */
+
+.trabalhe {
+    width: 100%;
+    padding: clamp(50px, 7vw, 85px) var(--espaco-lateral);
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse 55% 45% at 50% 12%,
+            rgba(220, 160, 180, 0.85) 0%,
+            rgba(150, 65, 85, 0.45) 45%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 45% 40% at 50% 35%,
+            rgba(190, 20, 35, 0.95) 0%,
+            transparent 100%
+        ),
+
+        radial-gradient(
+            ellipse 40% 35% at 50% 72%,
+            rgba(190, 0, 0, 0.95) 0%,
+            transparent 100%
+        ),
+
+        linear-gradient(
+            110deg,
+            #20090d 0%,
+            #4a080d 50%,
+            #20090d 100%
+        );
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.trabalhe h2 {
+    margin-bottom: 20px;
+
+    color: var(--branco);
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 700;
+}
+
+.trabalhe p {
+    max-width: 850px;
+    margin: 0 auto;
+
+    color: var(--branco);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   2. APRESENTAÇÃO DA EMPRESA
+   ========================================================= */
+
+.apresentacao2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+
+    width: 100%;
+    padding: clamp(50px, 7vw, 85px) var(--espaco-lateral);
+
+    background: var(--cinza-fundo);
+}
+
+/* Texto à esquerda */
+
+.apresentacao2-texto {
+    flex: 1;
+    max-width: 600px;
+}
+
+.apresentacao2-texto h2 {
+    margin-bottom: 22px;
+
+    color: var(--azul-escuro);
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.apresentacao2-texto p {
+    margin: 0;
+
+    color: var(--cinza-texto);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   3. COLUNA DA IMAGEM E DOS CARDS
+   ========================================================= */
+
+.apresentacao2-lateral {
+    flex: 1;
+    min-width: 0;
+    max-width: 520px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Imagem principal */
+
+.apresentacao2-lateral > img {
+    display: block;
+
+    width: 100%;
+    height: 280px;
+
+    object-fit: cover;
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+}
+
+
+/* =========================================================
+   4. CARDS DE INDICADORES
+   ========================================================= */
+
+.stats-container {
+    display: flex;
+    gap: 10px;
+
+    width: 100%;
+    padding: 0;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 0;
+
+    padding: 12px 10px;
+
+    border: 1px solid #FF0000;
+    border-radius: 12px;
+
+    background: #FFFFFF;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Ícones */
+
+.stat-card .icon {
+    width: 21px;
+    height: 21px;
+
+    object-fit: contain;
+    margin-bottom: 7px;
+}
+
+/* Números */
+
+.stat-card h2 {
+    margin: 0;
+
+    color: #171717;
+    font-size: clamp(13px, 1.3vw, 18px);
+    font-weight: 700;
+    line-height: 1.2;
+
+    overflow-wrap: anywhere;
+}
+
+/* Descrições */
+
+.stat-card p {
+    margin: 3px 0 0;
+
+    color: #777777;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+
+/* =========================================================
+   5. FORMULÁRIO DE CONTATO
+   ========================================================= */
+
+.contact-form {
+    width: 100%;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: clamp(24px, 4.5vw, 48px);
+
+    background: var(--branco);
+    border: 1px solid var(--cinza-borda);
+    border-top: 5px solid var(--vermelho);
+    border-radius: 20px;
+    box-shadow: var(--sombra-forte);
+}
+
+/* Organização dos campos */
+
+.contact-form .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -10px;
+}
+
+.contact-form .col-lg-6 {
+    width: 50%;
+    padding: 0 10px;
+}
+
+.contact-form .col-12 {
+    width: 100%;
+    padding: 0 10px;
+}
+
+.contact-form .mb-4 {
+    margin-bottom: 22px;
+}
+
+/* Labels */
+
+.contact-form label {
+    display: block;
+    margin-bottom: 7px;
+
+    color: var(--azul-escuro);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Campos */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px 18px;
+
+    color: var(--azul-escuro);
+    font-size: 16px;
+
+    background: var(--cinza-fundo);
+    border: 1.5px solid transparent;
+    border-radius: 12px;
+
+    outline: none;
+
+    transition:
+        background var(--transicao),
+        border-color var(--transicao),
+        box-shadow var(--transicao);
+}
+
+.contact-form input {
+    height: 54px;
+}
+
+.contact-form textarea {
+    min-height: 170px;
+    resize: vertical;
+}
+
+/* Campo de anexo */
+
+.contact-form input[type="file"] {
+    height: auto;
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* Placeholder */
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #6F7D8A;
+    opacity: 1;
+}
+
+/* Hover */
+
+.contact-form input:hover,
+.contact-form textarea:hover {
+    border-color: var(--cinza-borda);
+}
+
+/* Foco */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    background: var(--branco);
+    border-color: var(--vermelho);
+    box-shadow: 0 0 0 4px rgba(214, 40, 40, 0.14);
+}
+
+/* Validação */
+
+.contact-form input:user-invalid,
+.contact-form textarea:user-invalid {
+    border-color: var(--vermelho-escuro);
+    background: #FFF5F5;
+}
+
+/* Botão */
+
+.contact-form button {
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 22px;
+
+    color: var(--branco);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+
+    background: var(--gradiente-vermelho);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(183, 28, 28, 0.25);
+
+    cursor: pointer;
+
+    transition:
+        transform var(--transicao),
+        box-shadow var(--transicao),
+        filter var(--transicao);
+}
+
+.contact-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(183, 28, 28, 0.35);
+    filter: brightness(1.05);
+}
+
+.contact-form button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(183, 28, 28, 0.3);
+}
+
+.contact-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   5.1. SEÇÃO DO FORMULÁRIO
+   ========================================================= */
+
+main > section:has(.contact-form) {
+    padding: 65px var(--espaco-lateral);
+}
+
+main > section:has(.contact-form) h2 {
+    margin-bottom: 35px;
+
+    color: var(--azul-escuro);
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 700;
+    text-align: center;
+}
+
+

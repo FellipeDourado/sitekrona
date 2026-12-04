@@ -1,0 +1,1212 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/torre.css">
+
+    <title>Torre de Controle - Grupo Krona</title>
+</head>
+
+<body>
+
+    <!-- =====================================================
+         CABEÇALHO
+    ====================================================== -->
+
+    <header>
+
+        <img
+            src="/assets/Logotipo Branco.png"
+            alt="Logo do Grupo Krona"
+            width="150"
+        >
+
+        <h1 data-i18n="welcome">
+            Bem-vindo ao Grupo Krona
+        </h1>
+
+        <nav>
+            <ul>
+
+                <li>
+                    <a href="inicio.html" data-i18n="home">
+                        Início
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sobre.html" data-i18n="about">
+                        Sobre
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./ERRO/404.html" data-i18n="services">
+                        Serviços
+                    </a>
+                </li>
+
+                <!-- PRODUTOS -->
+
+                <li class="dropdown">
+
+                    <button class="dropdown-toggle" type="button" data-i18n="products">
+                        Produtos
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <a href="" target="_blank" data-i18n="timeManagement">
+                            Controle de Jornada
+                        </a>
+
+                        <a href="" target="_blank" data-i18n="controlTower">
+                            Torre de Controle
+                        </a>
+
+                        <a href="" target="_blank" data-i18n="kronaTwo">
+                            Krona Two
+                        </a>
+
+                        <a href="" target="_blank" data-i18n="checklistOea">
+                            Checklist OEA
+                        </a>
+
+                    </div>
+
+                </li>
+
+                <li>
+                    <a href="torre.html" data-i18n="controlTower">
+                        Torre de Controle
+                    </a>
+                </li>
+
+                <!-- CONTATO -->
+
+                <li class="dropdown">
+
+                    <button class="dropdown-toggle" type="button" data-i18n="contact">
+                        Contato
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <a href="contato.html" data-i18n="contact">
+                            Contato
+                        </a>
+
+                        <a href="trabalhe.html" data-i18n="careers">
+                            Trabalhe Conosco
+                        </a>
+
+                    </div>
+
+                </li>
+
+            </ul>
+        </nav>
+
+        <!-- ACESSO RÁPIDO -->
+
+        <ul class="dropdown">
+
+            <button class="dropdown-toggle" type="button">
+
+                <span data-i18n="quickAccess">
+                    Acesso Rápido
+                </span>
+
+                <span class="dropdown-arrow">&#9662;</span>
+
+            </button>
+
+            <div class="dropdown-menu">
+
+                <a
+                    href="https://krona.api.br:8443/sistema/login.aspx"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="KronaTwo"
+                >
+                    Krona Two
+                </a>
+              
+                <a href="https://c2tower.grupokrona.com.br/login"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-i18n="controlTower">
+                    Torre de Controle
+                </a>
+
+                <a href="https://www.kronalabs.com.br/Account/Login?ReturnUrl=%2f"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-i18n="timeManagement">
+                    Controle de Jornada
+                </a>
+
+                <a href="https://grupokrona.eadplataforma.app/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-i18n="elearning">
+                    E-learning
+                </a>
+
+                <a href="http://192.168.1.58/intranet/index.html"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-i18n="intranet">
+                    Intranet
+                </a>
+
+            </div>
+
+        </ul>
+
+        <!-- SELETOR DE IDIOMA -->
+       <div class="language-dropdown">
+    <button class="language-selected" id="languageButton" type="button">
+        <img src="https://flagcdn.com/w40/br.png" alt="Português">
+        <span>PT</span>
+        <i class="bi bi-chevron-down"></i>
+    </button>
+
+    <div class="language-options" id="languageOptions">
+        <button type="button" data-lang="pt">
+            <img src="https://flagcdn.com/w40/br.png" alt="">
+            Português
+        </button>
+
+        <button type="button" data-lang="en">
+            <img src="https://flagcdn.com/w40/us.png" alt="">
+            English
+        </button>
+
+        <button type="button" data-lang="es">
+            <img src="https://flagcdn.com/w40/es.png" alt="">
+            Español
+        </button>
+    </div>
+
+    </header>
+
+    
+<main>
+
+    <!-- =====================================================
+         1. HERO — APRESENTAÇÃO DA TORRE DE CONTROLE
+    ====================================================== -->
+
+    <section class="torre-hero">
+
+        <div class="torre-hero-content">
+
+            <span class="torre-eyebrow" data-i18n="towerEyebrow">
+                TECNOLOGIA E INTELIGÊNCIA LOGÍSTICA
+            </span>
+
+            <h1 data-i18n="towerHeroTitle">
+                Sua operação logística sob controle.
+            </h1>
+
+            <p data-i18n="towerHeroText">
+                Inteligência, monitoramento e gestão em tempo real para
+                acompanhar viagens, identificar riscos e tomar decisões
+                com mais agilidade.
+            </p>
+
+            <div class="torre-hero-actions">
+
+                <a href="#funcionalidades"
+                   class="btn-primary"
+                   data-i18n="towerHeroButton">
+                    Conheça a solução
+                </a>
+
+                <a href="#contato-torre"
+                   class="btn-outline-light"
+                   data-i18n="towerContactButton">
+                    Entre em contato
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="torre-hero-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-torre-de-controle-grupo-krona.svg"
+                alt="Representação da Torre de Controle do Grupo Krona"
+                fetchpriority="high"
+            >
+
+        </div>
+
+        <a href="#apresentacao-torre" class="torre-scroll">
+            <span data-i18n="towerScroll">Explore a solução</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+
+    </section>
+
+
+    <!-- =====================================================
+         2. APRESENTAÇÃO DA SOLUÇÃO
+    ====================================================== -->
+
+    <section class="torre-intro" id="apresentacao-torre">
+
+        <div class="torre-intro-content">
+
+            <span class="section-eyebrow" data-i18n="towerIntroEyebrow">
+                VISIBILIDADE PARA TODA A OPERAÇÃO
+            </span>
+
+            <h2 data-i18n="towerIntroTitle">
+                Mais controle. Mais inteligência. Melhores decisões.
+            </h2>
+
+            <p data-i18n="towerIntroText">
+                A Torre de Controle do Grupo Krona é uma solução
+                desenvolvida para o controle logístico e a análise de
+                desempenho. Com acesso a dados em tempo real, permite
+                acompanhar operações, identificar atrasos e obter
+                informações importantes para decisões mais rápidas
+                e eficazes.
+            </p>
+
+        </div>
+
+        <div class="torre-intro-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower.svg"
+                alt="Interface da plataforma Torre de Controle"
+                loading="lazy"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         3. FUNCIONALIDADES — CARDS
+    ====================================================== -->
+
+    <section class="torre-funcionalidades" id="funcionalidades">
+
+        <div class="section-heading">
+
+            <span class="section-eyebrow" data-i18n="towerFeaturesEyebrow">
+                RECURSOS DA PLATAFORMA
+            </span>
+
+            <h2 data-i18n="towerFeaturesTitle">
+                Uma visão completa da sua operação.
+            </h2>
+
+            <p data-i18n="towerFeaturesText">
+                Ferramentas integradas para monitorar, analisar e
+                acompanhar os principais indicadores da operação logística.
+            </p>
+
+        </div>
+
+
+        <div class="torre-features-grid">
+
+            <article class="torre-feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-table-cells-large"><img src="./assets/grid.png" alt="GRID Personalizável" loading="lazy"></i>
+                </div>
+
+                <h3 data-i18n="towerFeatureGridTitle">
+                    GRID Personalizável
+                </h3>
+
+                <p data-i18n="towerFeatureGridText">
+                    Monitore o tempo de trânsito, identifique atrasos
+                    e acompanhe as rotas dos veículos.
+                </p>
+
+            </article>
+
+
+            <article class="torre-feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-location-dot"><img src="./assets/posicao_veiculos.png" alt="Posição dos Veículos" loading="lazy"></i>
+                </div>
+
+                <h3 data-i18n="towerFeaturePositionTitle">
+                    Posição dos Veículos
+                </h3>
+
+                <p data-i18n="towerFeaturePositionText">
+                    Consulte informações atualizadas sobre a última
+                    viagem e o tempo de inatividade dos veículos.
+                </p>
+
+            </article>
+
+
+            <article class="torre-feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-map-location-dot"><img src="./assets/mapa.png" alt="Mapas Personalizados" loading="lazy"></i>
+                </div>
+
+                <h3 data-i18n="towerFeatureMapsTitle">
+                    Mapas Personalizados
+                </h3>
+
+                <p data-i18n="towerFeatureMapsText">
+                    Crie visualizações para diferentes categorias
+                    de veículos e acompanhe a operação.
+                </p>
+
+            </article>
+
+
+            <article class="torre-feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-shield-halved"><img src="./assets/cone.png" alt="Funil de Risco" loading="lazy"></i>
+                </div>
+
+                <h3 data-i18n="towerFeatureRiskTitle">
+                    Funil de Risco
+                </h3>
+
+                <p data-i18n="towerFeatureRiskText">
+                    Acompanhe os níveis de risco das viagens e
+                    identifique situações que precisam de atenção.
+                </p>
+
+            </article>
+
+
+            <article class="torre-feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-chart-line"><img src="./assets/agilidades.png" alt="Agilidade nas Decisões" loading="lazy"></i>
+                </div>
+
+                <h3 data-i18n="towerFeatureDecisionsTitle">
+                    Agilidade nas Decisões
+                </h3>
+
+                <p data-i18n="towerFeatureDecisionsText">
+                    Tenha acesso às informações operacionais
+                    para agilizar a análise de ocorrências.
+                </p>
+
+            </article>
+
+
+            <article class="torre-feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-triangle-exclamation"><img src="./assets/prevencao.png" alt="Prevenção de Acidentes" loading="lazy"></i>
+                </div>
+
+                <h3 data-i18n="towerFeaturePreventionTitle">
+                    Prevenção de Acidentes
+                </h3>
+
+                <p data-i18n="towerFeaturePreventionText">
+                    Atue nos principais fatores de risco,
+                    contribuindo para a segurança das operações.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         4. CONE DE RISCO
+    ====================================================== -->
+
+    <section class="torre-risk" id="cone-de-risco">
+
+        <div class="torre-risk-content">
+
+            <span class="section-eyebrow" data-i18n="towerRiskEyebrow">
+                GERENCIAMENTO PROATIVO
+            </span>
+
+            <h2 data-i18n="towerRiskTitle">
+                Cone de Risco
+            </h2>
+
+            <p data-i18n="towerRiskText">
+                O Cone de Risco apresenta o grau de risco da operação,
+                destacando em tempo real as viagens que precisam de
+                tratamento prioritário. É uma ferramenta de apoio ao
+                gerenciamento proativo de situações de perigo.
+            </p>
+
+            <div class="torre-risk-levels">
+
+                <div class="risk-level">
+                    <span class="risk-dot automatico"></span>
+                    <div>
+                        <h3 data-i18n="towerRiskAutomaticTitle">Automático</h3>
+                        <p data-i18n="towerRiskAutomaticText">
+                            Atuação do integrador na interpretação e
+                            gerenciamento dos eventos da tecnologia.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="risk-level">
+                    <span class="risk-dot assistido"></span>
+                    <div>
+                        <h3 data-i18n="towerRiskAssistedTitle">Assistido</h3>
+                        <p data-i18n="towerRiskAssistedText">
+                            Viagens com eventos identificados que
+                            necessitam de acompanhamento do operador
+                            dentro de um SLA configurável.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="risk-level">
+                    <span class="risk-dot perda-sinal"></span>
+                    <div>
+                        <h3 data-i18n="towerRiskSignalTitle">Perda de Sinal</h3>
+                        <p data-i18n="towerRiskSignalText">
+                            Interrupções no sinal da tecnologia,
+                            tratadas conforme os protocolos de segurança.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="risk-level">
+                    <span class="risk-dot suspeita"></span>
+                    <div>
+                        <h3 data-i18n="towerRiskSuspicionTitle">Suspeita e Forte Suspeita</h3>
+                        <p data-i18n="towerRiskSuspicionText">
+                            Situações anormais identificadas após as
+                            tratativas realizadas pelos operadores.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="risk-level">
+                    <span class="risk-dot acidente"></span>
+                    <div>
+                        <h3 data-i18n="towerRiskAccidentTitle">Acidente</h3>
+                        <p data-i18n="towerRiskAccidentText">
+                            Classificação de ocorrências relacionadas
+                            a acidentes durante a operação.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="risk-level">
+                    <span class="risk-dot roubo"></span>
+                    <div>
+                        <h3 data-i18n="towerRiskTheftTitle">Roubo</h3>
+                        <p data-i18n="towerRiskTheftText">
+                            Situações de perda de sinal tratadas por
+                            protocolos específicos de segurança.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="torre-risk-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-cone-de-risco.png"
+                alt="Representação dos níveis do Cone de Risco"
+                loading="lazy"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         5. TRANSIT-TIME
+    ====================================================== -->
+
+    <section class="torre-solution">
+
+        <div class="torre-solution-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-transit-time.png"
+                alt="Painel de Transit-Time da Torre de Controle"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="torre-solution-content">
+
+            <span class="section-eyebrow" data-i18n="towerTransitEyebrow">
+                MONITORAMENTO EM TEMPO REAL
+            </span>
+
+            <h2 data-i18n="towerTransitTitle">
+                Transit-Time
+            </h2>
+
+            <p data-i18n="towerTransitText">
+                Através de um GRID personalizável, acompanhe o tempo
+                de trânsito dos veículos em viagem, os tempos e
+                distâncias percorridas, tendências de atraso e
+                percentual de conclusão das rotas.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         6. RELATÓRIOS PERSONALIZADOS
+    ====================================================== -->
+
+    <section class="torre-solution torre-solution-reverse">
+
+        <div class="torre-solution-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-relatorios-personalizados.png"
+                alt="Painel de relatórios personalizados"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="torre-solution-content">
+
+            <span class="section-eyebrow" data-i18n="towerReportsEyebrow">
+                FLEXIBILIDADE E CUSTOMIZAÇÃO
+            </span>
+
+            <h2 data-i18n="towerReportsTitle">
+                Relatórios Personalizados
+            </h2>
+
+            <p data-i18n="towerReportsText">
+                Personalize o GRID com as informações desejadas,
+                escolhendo as colunas e o formato de visualização
+                que melhor atendem às necessidades da operação,
+                incluindo relatórios em HTML ou XLS.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         7. MAPAS DE NAVEGAÇÃO
+    ====================================================== -->
+
+    <section class="torre-solution">
+
+        <div class="torre-solution-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-mapa-de-navegacao.png"
+                alt="Mapa de navegação e localização dos veículos"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="torre-solution-content">
+
+            <span class="section-eyebrow" data-i18n="towerMapsEyebrow">
+                VISIBILIDADE DA FROTA
+            </span>
+
+            <h2 data-i18n="towerMapsTitle">
+                Mapas de Navegação
+            </h2>
+
+            <p data-i18n="towerMapsText">
+                Acesse a última posição dos veículos, carregados
+                ou vazios, e consulte informações sobre a última
+                viagem e o tempo de inatividade.
+            </p>
+
+            <p data-i18n="towerMapsText2">
+                Personalize as visualizações e utilize filtros
+                para acompanhar categorias como frota própria,
+                veículos agregados e motoristas autônomos.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         8. PAINÉIS DE PERFORMANCE E EVENTOS
+    ====================================================== -->
+
+    <section class="torre-panels" id="paineis">
+
+        <div class="section-heading">
+
+            <span class="section-eyebrow" data-i18n="towerPanelsEyebrow">
+                ACOMPANHAMENTO E ANÁLISE
+            </span>
+
+            <h2 data-i18n="towerPanelsTitle">
+                Informações organizadas para decisões melhores.
+            </h2>
+
+            <p data-i18n="towerPanelsText">
+                Acompanhe etapas, eventos e indicadores da operação
+                em painéis que facilitam a visualização dos processos.
+            </p>
+
+        </div>
+
+
+        <div class="torre-panel-grid">
+
+            <article class="torre-panel-card">
+
+                <img
+                    src="https://grupokrona.com.br/src/img/produtos/c2-tower-painel-de-performance.png"
+                    alt="Painel de performance"
+                    loading="lazy"
+                >
+
+                <div class="torre-panel-content">
+
+                    <h3 data-i18n="towerPerformanceTitle">
+                        Painel de Performance
+                    </h3>
+
+                    <p data-i18n="towerPerformanceText">
+                        Visualize as etapas de liberação da viagem
+                        em um único painel e acompanhe o processo
+                        de cada participante em tempo real.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="torre-panel-card">
+
+                <img
+                    src="https://grupokrona.com.br/src/img/produtos/c2-tower-painel-de-eventos.png"
+                    alt="Painel de eventos"
+                    loading="lazy"
+                >
+
+                <div class="torre-panel-content">
+
+                    <h3 data-i18n="towerEventsTitle">
+                        Painel de Eventos
+                    </h3>
+
+                    <p data-i18n="towerEventsText">
+                        Acompanhe viagens em andamento, identifique
+                        desvios, personalize informações e consulte
+                        o detalhamento das etapas do tracking.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         9. CONTROLE DE DOCAS
+    ====================================================== -->
+
+    <section class="torre-solution torre-solution-reverse">
+
+        <div class="torre-solution-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-controle-de-docas.png"
+                alt="Painel de controle de docas"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="torre-solution-content">
+
+            <span class="section-eyebrow" data-i18n="towerDocksEyebrow">
+                GESTÃO OPERACIONAL
+            </span>
+
+            <h2 data-i18n="towerDocksTitle">
+                Controle de Docas
+            </h2>
+
+            <p data-i18n="towerDocksText">
+                Monitore a disponibilidade e o tempo de utilização
+                das docas, identificando ocorrências de No Show
+                relacionadas ao tempo de carregamento.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         10. VIAGENS EM TEMPO REAL
+    ====================================================== -->
+
+    <section class="torre-solution">
+
+        <div class="torre-solution-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-viagens-em-tempo-real.png"
+                alt="Painel de viagens em tempo real"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="torre-solution-content">
+
+            <span class="section-eyebrow" data-i18n="towerTripsEyebrow">
+                ACOMPANHAMENTO ONLINE
+            </span>
+
+            <h2 data-i18n="towerTripsTitle">
+                Viagens em Tempo Real
+            </h2>
+
+            <p data-i18n="towerTripsText">
+                Acompanhe as viagens por tipo, cliente, valores
+                embarcados e status. Consulte cada viagem no mapa
+                e visualize o tempo de trânsito de forma online.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         11. OCIOSIDADE DA FROTA
+    ====================================================== -->
+
+    <section class="torre-solution torre-solution-reverse">
+
+        <div class="torre-solution-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-ociosidade-da-frota.png"
+                alt="Painel de acompanhamento da ociosidade da frota"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="torre-solution-content">
+
+            <span class="section-eyebrow" data-i18n="towerFleetEyebrow">
+                GESTÃO ESTRATÉGICA
+            </span>
+
+            <h2 data-i18n="towerFleetTitle">
+                Ociosidade da Frota
+            </h2>
+
+            <p data-i18n="towerFleetText">
+                Acompanhe a localização dos veículos e verifique
+                quanto tempo estão sem realizar viagens. Consulte
+                informações que auxiliam no controle e na otimização
+                da utilização da frota.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         12. NÃO CONFORMIDADES
+    ====================================================== -->
+
+    <section class="torre-solution">
+
+        <div class="torre-solution-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-nao-conformidades.png"
+                alt="Painel de não conformidades"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="torre-solution-content">
+
+            <span class="section-eyebrow" data-i18n="towerNonconformitiesEyebrow">
+                CONTROLE E ACOMPANHAMENTO
+            </span>
+
+            <h2 data-i18n="towerNonconformitiesTitle">
+                Não Conformidades
+            </h2>
+
+            <p data-i18n="towerNonconformitiesText">
+                Acompanhe as não conformidades em tempo real,
+                visualize as respectivas responsabilidades
+                e consulte o ranking de motoristas.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         13. STATUS SIPAT
+    ====================================================== -->
+
+    <section class="torre-solution torre-solution-reverse">
+
+        <div class="torre-solution-image">
+
+            <img
+                src="https://grupokrona.com.br/src/img/produtos/c2-tower-status-sipat.png"
+                alt="Painel de acompanhamento SIPAT"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="torre-solution-content">
+
+            <span class="section-eyebrow" data-i18n="towerSipatEyebrow">
+                SEGURANÇA OPERACIONAL
+            </span>
+
+            <h2 data-i18n="towerSipatTitle">
+                Status SIPAT
+            </h2>
+
+            <p data-i18n="towerSipatText">
+                Acompanhe indicadores relacionados à segurança
+                operacional e às não conformidades, contribuindo
+                para identificar fatores de risco de forma antecipada.
+            </p>
+
+            <ul class="torre-sipat-list">
+
+                <li data-i18n="towerSipatItem1">Tempo de Direção</li>
+                <li data-i18n="towerSipatItem2">Tempo de Jornada</li>
+                <li data-i18n="towerSipatItem3">Faixas de Velocidade</li>
+                <li data-i18n="towerSipatItem4">Horário de Corte</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         14. CHAMADA FINAL E FORMULÁRIO
+    ====================================================== -->
+
+    <section class="torre-contact" id="contato-torre">
+
+        <div class="torre-contact-content">
+
+            <span class="section-eyebrow" data-i18n="towerContactEyebrow">
+                CONHEÇA A SOLUÇÃO
+            </span>
+
+            <h2 data-i18n="towerContactTitle">
+                Sua operação pode ir mais longe.
+            </h2>
+
+            <p data-i18n="towerContactText">
+                Entre em contato com a equipe do Grupo Krona
+                e conheça melhor as possibilidades da Torre
+                de Controle para sua operação.
+            </p>
+
+        </div>
+
+
+        <form
+            class="contact-form torre-contact-form"
+            action="mail/sendmail.php"
+            method="POST"
+        >
+
+            <input type="hidden" name="form_type" value="subject_form">
+
+            <div class="form-group">
+
+                <label for="torre-nome" data-i18n="nameLabel">
+                    Nome
+                </label>
+
+                <input
+                    type="text"
+                    id="torre-nome"
+                    name="nome"
+                    placeholder="Digite seu nome"
+                    data-i18n-placeholder="namePlaceholder"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="torre-email" data-i18n="emailLabel">
+                    E-mail
+                </label>
+
+                <input
+                    type="email"
+                    id="torre-email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    data-i18n-placeholder="emailPlaceholder"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="torre-telefone" data-i18n="phoneLabel">
+                    Telefone
+                </label>
+
+                <input
+                    type="tel"
+                    id="torre-telefone"
+                    name="tel"
+                    placeholder="Digite seu telefone"
+                    data-i18n-placeholder="phonePlaceholder"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="torre-assunto" data-i18n="subjectLabel">
+                    Assunto
+                </label>
+
+                <input
+                    type="text"
+                    id="torre-assunto"
+                    name="assunto"
+                    value="Interesse na Torre de Controle"
+                    readonly
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="torre-mensagem" data-i18n="messageLabel">
+                    Mensagem
+                </label>
+
+                <textarea
+                    id="torre-mensagem"
+                    name="mensagem"
+                    rows="5"
+                    placeholder="Como podemos ajudar?"
+                    data-i18n-placeholder="messagePlaceholder"
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <button type="submit" data-i18n="sendForm">
+                Enviar mensagem
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+    <!-- =====================================================
+         RODAPÉ
+    ====================================================== -->
+
+    <footer>
+
+        <div class="col-12">
+
+            <h5 class="text-white">
+
+                <i class="bi-geo-alt-fill me-2"></i>
+
+                <a
+                    href="https://www.google.com/maps/place/Grupo+Krona+-+Gerenciamento+de+Riscos/@-23.4640635,-46.5255887,15z/data=!4m6!3m5!1s0x94ce5f12fd9e02d3:0x7a36c96c493cc91!8m2!3d-23.4640635!4d-46.5255887!16s%2Fg%2F1ptymscrj?entry=ttu"
+                    class="custom-link address"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="footerAddress"
+                >
+                    Rua Guaíra, 83 - Jardim Barbosa
+                </a>
+
+            </h5>
+
+
+            <a
+                href="mailto:contato@kronatech.com.br"
+                class="custom-link mt-3"
+            >
+                contato@kronatech.com.br
+            </a>
+
+            <br>
+
+
+            <a
+                href="mailto:sac@kronatech.com.br"
+                class="custom-link mt-3"
+            >
+                sac@kronatech.com.br
+            </a>
+
+            <br>
+
+
+            <a
+                href="tel:551136140400"
+                class="custom-link mt-3 mb-5"
+            >
+                (11) 3614-0400
+            </a>
+
+        </div>
+
+
+        <!-- REDES SOCIAIS -->
+
+        <div class="col-lg-3 col-5 ms-auto">
+
+            <ul class="social-icon">
+
+                <li>
+
+                    <a
+                        href="https://www.facebook.com/profile.php?id=61576161253268"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-icon-link bi-facebook"
+                    >
+                        <img
+                            src="/assets/facebook.png"
+                            alt="Facebook"
+                            width="20"
+                            height="20"
+                        >
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a
+                        href="https://www.instagram.com/grupokrona_oficial/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-icon-link bi-instagram"
+                    >
+                        <img
+                            src="/assets/instagram.png"
+                            alt="Instagram"
+                            width="20"
+                            height="20"
+                        >
+                    </a>
+
+                </li>
+
+
+                <li>
+
+                    <a
+                        href="https://www.linkedin.com/company/grupokrona-gerenciamento-de-risco/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-icon-link bi-linkedin"
+                    >
+                        <img
+                            src="/assets/linkedin.png"
+                            alt="LinkedIn"
+                            width="20"
+                            height="20"
+                        >
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <p data-i18n="copyright">
+            © 2026 Grupo Krona. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="./js/traducao.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
